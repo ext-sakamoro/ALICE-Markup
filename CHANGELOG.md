@@ -7,6 +7,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/).
 ## [Unreleased]
 
 ### Changed
+- CI: 公開文の検査 (`scripts/public_text.sh` / `.github/workflows/public-text.yml` / `scripts/test_public_text.py`) を ALICE-Audit の版にそろえ、検査器の pin を ALICE-Law a5824065 に上げた 枝の最初の push はその push が新しく公開する commit だけを読む
 
 - CI: 共有の `test_check_eol`、`eol.yml`、`public-text.yml` を新しい版にした
 - CI: the shared public text workflow and its tests (`.github/workflows/public-text.yml`, `scripts/test_public_text.py`) are now byte-identical with the other ALICE crates' copies. The tests of `scripts/cargo_test_min.sh` move from the shared workflow to the `test` job of `ci.yml`, and `scripts/preflight.sh` is regenerated to match; the public text tests gain the cases the shared copy has (a planted finding, the checker's revision and checksum, settings approved by the pin)
